@@ -3,7 +3,7 @@
 
 Name: python-markupsafe
 Version: 0.23
-Release: 18%{?dist}
+Release: 19%{?dist}
 Summary: Implements a XML/HTML/XHTML Markup safe string for Python
 
 Group: Development/Languages
@@ -77,6 +77,10 @@ rm $RPM_BUILD_ROOT/%{python3_sitearch}/markupsafe/*.c
 %endif
 
 %changelog
+* Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 0.23-19
+- Bumping due to problems with modular RPM upgrade path (#1695587)
+- Related: rhbz#1693974
+
 * Tue Jul 31 2018 Lumír Balhar <lbalhar@redhat.com> - 0.23-18
 - Make possible to disable python3 subpackage 
 - Disable debugsource package
