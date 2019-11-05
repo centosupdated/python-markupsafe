@@ -77,9 +77,9 @@ rm $RPM_BUILD_ROOT/%{python3_sitearch}/markupsafe/*.c
 %endif
 
 %changelog
-* Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 0.23-19
-- Bumping due to problems with modular RPM upgrade path (#1695587)
-- Related: rhbz#1693974
+* Thu Apr 25 2019 Tomas Orsava <torsava@redhat.com> - 0.23-19
+- Bumping due to problems with modular RPM upgrade path
+- Resolves: rhbz#1695587
 
 * Tue Jul 31 2018 Lumír Balhar <lbalhar@redhat.com> - 0.23-18
 - Make possible to disable python3 subpackage 
